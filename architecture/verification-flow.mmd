@@ -1,0 +1,12 @@
+sequenceDiagram
+    participant A as Auditor / Verifier
+    participant V as Verification API
+    participant S as Off-chain storage
+    participant L as Anchor service / DAG
+    A->>V: Request verification (record/batch)
+    V->>S: Retrieve payload, digest and proof
+    S-->>V: Payload and proof package
+    V->>L: Resolve anchor and status
+    L-->>V: Anchor receipt / commitment
+    V->>V: Recompute digest and verify Merkle proof
+    V-->>A: Separate integrity, availability and anchor results

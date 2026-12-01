@@ -1,0 +1,6 @@
+asset_id,asset,creator_or_source,ownership_status,third_party_material,proposed_licence,evidence_needed,status
+IPR-01,Source voluntary guidance DOCX,user-supplied source,confirm ownership and redistribution rights,check embedded third-party content,CC BY 4.0 proposed,author/rights confirmation,pending
+IPR-02,New modular specification files,prepared from source document,confirm authorship and review changes,source-derived material,CC BY 4.0 proposed,author and provenance record,pending
+IPR-03,Architecture diagrams,repository draft diagrams,original diagram source created for package,no external artwork intended,CC BY 4.0 proposed,confirm author and review,pending
+IPR-04,Reference implementation code,not supplied in this package,not applicable yet,dependency review required,Apache-2.0 proposed,code inventory and SBOM,not-present
+IPR-05,Third-party libraries,not supplied in this package,not applicable yet,dependency licences unknown,each original licence,dependency/SBOM report,not-present

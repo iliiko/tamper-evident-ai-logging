@@ -1,0 +1,14 @@
+{
+  "profile_id": "example-profile-v0.1",
+  "batch_id": "example-batch-0001",
+  "tree_size": 1,
+  "merkle_root": "REPLACE_WITH_REAL_DIGEST",
+  "hash_algorithm": "SHA-256",
+  "canonicalisation_profile": "example-canonical-json-v1",
+  "anchor_service_id": "example-anchor-service",
+  "anchor_transaction_id": "REPLACE_WITH_REAL_TRANSACTION_ID",
+  "submission_time": "2026-01-15T10:00:01Z",
+  "anchor_status": "illustrative-not-submitted",
+  "proof_reference": "opaque://proof/example-batch-0001",
+  "_note": "Illustrative placeholder only; no transaction was submitted."
+}

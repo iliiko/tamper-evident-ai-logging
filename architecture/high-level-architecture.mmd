@@ -1,0 +1,14 @@
+flowchart LR
+    A[AI system / runtime] --> B[Authenticated event collector]
+    B --> C[Log Bridge]
+    C --> D[Canonicalise event]
+    D --> E[Hash event]
+    E --> F[Merkle batch]
+    F --> G[Anchor service / DAG]
+    D --> H[Protected off-chain payload store]
+    F --> I[Proof and receipt store]
+    G --> I
+    I --> J[Independent verifier]
+    H --> J
+    G --> J
+    K[Optional TEE and remote attestation] -. protects selected processing .-> C

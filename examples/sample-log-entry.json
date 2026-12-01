@@ -1,0 +1,15 @@
+{
+  "event_id": "example-event-0001",
+  "event_type": "model_response",
+  "event_time": "2026-01-15T10:00:00Z",
+  "collection_time": "2026-01-15T10:00:00.120Z",
+  "source_id": "example-runtime-01",
+  "system_id": "example-high-risk-ai-system",
+  "model_version": "model-version-placeholder",
+  "session_id": "example-session-01",
+  "sequence_number": 1,
+  "payload_ref": "opaque://payload/example-event-0001",
+  "schema_version": "0.1",
+  "integrity_profile": "example-sha256-canonical-json-v1",
+  "_note": "Illustrative only. Values are synthetic; do not use as a production schema without review."
+}

@@ -1,0 +1,9 @@
+id,asset,threat,attack_path,existing_control,additional_mitigation,residual_risk,owner,status
+TM-01,event completeness,event omission,collector or bridge drops an event,none specified in source,source sequence numbers and independent reconciliation,open,unassigned,open
+TM-02,event authenticity,source spoofing,attacker injects false event,not fully specified,authenticated source identity and signed event envelope,open,unassigned,open
+TM-03,payload integrity,payload alteration,storage administrator changes payload,hash and Merkle verification,independent anchor and proof retention,open,unassigned,open
+TM-04,key material,key compromise,signing or encryption key stolen,key management profile incomplete,rotation revocation HSM or equivalent controls,open,unassigned,open
+TM-05,TEE trust,stale or invalid attestation,compromised workload obtains key,TEE proposed,attestation freshness and revocation policy,open,unassigned,open
+TM-06,anchor independence,collusion or control,provider controls both logs and anchor,third-party anchoring proposed,independent governance and witness diversity,open,unassigned,open
+TM-07,availability,payload deletion,off-chain store unavailable,not fully specified,backup replication and retention controls,open,unassigned,open
+TM-08,privacy,metadata leakage,identifiers or storage references exposed,hash-only anchoring proposed,metadata minimisation and opaque references,open,unassigned,open

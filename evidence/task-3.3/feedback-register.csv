@@ -1,0 +1,2 @@
+feedback_id,date_utc,community,channel_or_url,person_or_org_if_public,issue_or_question,affected_file_or_clause,maintainer_response,decision,change_commit,status,permission_to_quote
+FB-001,,,,,,,,,,,open,
